@@ -1,0 +1,7 @@
+Camera2 Lab 0.1.0 — verifiche locali
+PASS: javac + test JVM ProbeMathTest (dimensione NV21, stride e offset dei piani, ordine VU, limiti, confronto metadati, istogramma, capacità).
+PASS: parsing sintattico Java 17 (8 file Java, incluso test).
+PASS: parsing XML (manifest, stile, icona).
+PENDING: build Android (Gradle/Android SDK assenti, accesso al repository SDK non disponibile).
+PENDING: lint Android, installazione, apertura Camera2, sessione YUV reale, metadati, ISP, esportazione e UI su dispositivo.
+Non sono state misurate prestazioni o capacità effettive su Android. Non è stato prodotto un APK locale.
